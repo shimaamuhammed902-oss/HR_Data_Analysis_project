@@ -53,6 +53,4 @@ Project Structure
                     and identified data quality issues.
 
 
-Author
 
-Alaa Ibrahim El_molakb
